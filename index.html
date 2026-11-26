@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARCHVNT vetrina</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>ARCHVNT <span>vetrina</span></h1>
+  <!-- Per rendere cliccabile "archvnt", sostituisci <strong> con <a href="IL-TUO-LINK-VINTED"> -->
+  <p class="desc">Capi selezionati, disponibili anche su Vinted: cerca <strong>archvnt</strong>.</p>
+  <p id="count"></p>
+</header>
+<section class="filters" aria-label="Filtri">
+  <div class="group"><span>Categoria</span><div id="categorie" class="chips"></div></div>
+  <div class="group"><span>Marca</span><div id="marche" class="chips"></div></div>
+  <div class="group"><span>Taglia</span><div id="taglie" class="chips"></div></div>
+  <div class="group"><span>Colore</span><div id="colori" class="chips"></div></div>
+  <button id="reset" hidden>Azzera filtri</button>
+</section>
+<main id="griglia"></main>
+<p id="vuoto" hidden></p>
+<div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto">
+  <button id="lbclose" aria-label="Chiudi">×</button>
+  <div class="lbstage"><img alt=""></div>
+  <button id="lbprev" class="lbnav" aria-label="Foto precedente">‹</button>
+  <button id="lbnext" class="lbnav" aria-label="Foto successiva">›</button>
+  <span id="lbcount"></span>
+</div>
+<script src="prodotti.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
