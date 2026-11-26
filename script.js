@@ -69,7 +69,7 @@ function disegna() {
     const info = document.createElement('div'); info.className = 'info';
     const add = (tag, txt, cls) => { if (!txt) return; const e = document.createElement(tag); e.textContent = txt; if (cls) e.className = cls; info.append(e); };
     add('h2', p.titolo);
-    add('p', p.prezzo != null && p.prezzo !== '' ? (typeof p.prezzo === 'number' ? '€ ' + p.prezzo.toFixed(2).replace('.', ',') : p.prezzo) : '', 'prezzo');
+    add('p', p.codice, 'prezzo');
     add('p', p.descrizione);
     add('p', [lista(p.colore).map(cap).join(', '), lista(p.taglie).length ? 'Taglia ' + lista(p.taglie).join(', ') : ''].filter(Boolean).join(' · '), 'tag');
     if (info.children.length) card.append(info);

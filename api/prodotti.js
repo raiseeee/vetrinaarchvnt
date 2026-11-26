@@ -58,7 +58,7 @@ module.exports = async (req, res) => {
       categoria: i.category || undefined,
       marca: i.brand || undefined,
       titolo: [i.brand, i.category].filter(Boolean).join(' ') || i.code || undefined,
-      prezzo: i.expected_price_cents != null ? i.expected_price_cents / 100 : undefined,
+      codice: i.code || undefined,
       colore: lista(i.color),          // funziona se aggiungi una colonna "color" a items
       taglie: lista(i.size)
     }));
